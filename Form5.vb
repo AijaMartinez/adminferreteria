@@ -2,6 +2,12 @@
 
 Public Class Form5
     Dim conexion As New SqlConnection("Server=LAPTOP-DNV18UKR\SQLEXPRESS;Database=base_ferreteria;Integrated Security=True")
+    Private formularioPadre As Form2
+    Public Sub New(padre As Form2)
+        InitializeComponent()
+        formularioPadre = padre
+    End Sub
+
     Private Sub Button4_Click(sender As Object, e As EventArgs) Handles Button4.Click
         conexion.Open()
         Dim cod As String = TextBox5.Text
@@ -22,24 +28,34 @@ Public Class Form5
     End Sub
 
     Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
-        conexion.Open()
-        Dim cod As String = TextBox5.Text
-        Dim cadena As String = "delete from products where id=" & cod
-        Dim comando As SqlCommand
-
-        comando = New SqlCommand(cadena, conexion)
-        Dim cant As Integer
-        cant = comando.ExecuteNonQuery()
-        If cant = 1 Then
-            TextBox1.Text = ""
-            TextBox2.Text = ""
-            TextBox3.Text = ""
-            TextBox4.Text = ""
-            MessageBox.Show("Se borró el artículo")
-        Else
-            MessageBox.Show("No existe un artículo con el código ingresado")
+        If String.IsNullOrWhiteSpace(TextBox5.Text) Or Not IsNumeric(TextBox5.Text) Then
+            MessageBox.Show("Por favor ingresa un ID válido antes de eliminar.", "ID inválido", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            TextBox5.Focus()
+            Exit Sub
         End If
-        conexion.Close()
+
+        Try
+            conexion.Open()
+            Dim cod As String = TextBox5.Text
+            Dim cadena As String = "DELETE FROM products WHERE id=" & cod
+            Dim comando As New SqlCommand(cadena, conexion)
+            Dim cant As Integer = comando.ExecuteNonQuery()
+
+            If cant = 1 Then
+                TextBox1.Text = ""
+                TextBox2.Text = ""
+                TextBox3.Text = ""
+                TextBox4.Text = ""
+                CargarProductosEnDataGridView()
+                MessageBox.Show("Se borró el artículo correctamente.")
+            Else
+                MessageBox.Show("No existe un artículo con el código ingresado.")
+            End If
+        Catch ex As Exception
+            MessageBox.Show("Error al eliminar: " & ex.Message)
+        Finally
+            conexion.Close()
+        End Try
 
     End Sub
 
@@ -60,6 +76,11 @@ Public Class Form5
     End Sub
 
     Private Sub Button3_Click(sender As Object, e As EventArgs) Handles Button3.Click
+        If String.IsNullOrWhiteSpace(TextBox6.Text) Or Not IsNumeric(TextBox6.Text) Then
+            MessageBox.Show("Por favor ingresa un ID válido antes de eliminar.", "ID inválido", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            TextBox5.Focus()
+            Exit Sub
+        End If
         conexion.Open()
         Dim cod As String = Val(TextBox6.Text)
         Dim cadena As String = "delete from categories where id=" & cod
@@ -80,6 +101,20 @@ Public Class Form5
         If Not Char.IsControl(e.KeyChar) And Not Char.IsDigit(e.KeyChar) Then
             e.Handled = True
         End If
+    End Sub
+
+
+    Private Sub CargarProductosEnDataGridView()
+        Dim conexion As New SqlConnection("Server=LAPTOP-DNV18UKR\SQLEXPRESS;Database=base_ferreteria;Integrated Security=True")
+        Dim consulta As String = "SELECT p.id, p.nombre_producto, p.cantidad, p.precio, p.descripcion, 
+                                 c.id AS id_categoria, c.nombre_categoria
+                                 FROM products p 
+                                 INNER JOIN categories c ON p.category_id = c.id"
+        Dim adaptador As New SqlDataAdapter(consulta, conexion)
+        Dim tabla As New DataTable()
+        adaptador.Fill(tabla)
+
+        formularioPadre.DataGridView1.DataSource = tabla
     End Sub
 
 

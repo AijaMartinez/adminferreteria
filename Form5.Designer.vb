@@ -103,6 +103,7 @@ Partial Class Form5
         '
         'Button4
         '
+        Me.Button4.Cursor = System.Windows.Forms.Cursors.Hand
         Me.Button4.Location = New System.Drawing.Point(228, 31)
         Me.Button4.Name = "Button4"
         Me.Button4.Size = New System.Drawing.Size(51, 31)
@@ -222,6 +223,7 @@ Partial Class Form5
         'Button1
         '
         Me.Button1.BackColor = System.Drawing.Color.Red
+        Me.Button1.Cursor = System.Windows.Forms.Cursors.Hand
         Me.Button1.FlatStyle = System.Windows.Forms.FlatStyle.Popup
         Me.Button1.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Button1.ForeColor = System.Drawing.Color.Transparent
@@ -253,9 +255,9 @@ Partial Class Form5
         Me.Label8.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label8.Location = New System.Drawing.Point(59, 3)
         Me.Label8.Name = "Label8"
-        Me.Label8.Size = New System.Drawing.Size(173, 13)
+        Me.Label8.Size = New System.Drawing.Size(176, 13)
         Me.Label8.TabIndex = 30
-        Me.Label8.Text = "Buscar el producto a Eliminar"
+        Me.Label8.Text = "Buscar la categoria a Eliminar"
         '
         'Label9
         '
@@ -269,6 +271,7 @@ Partial Class Form5
         '
         'Button2
         '
+        Me.Button2.Cursor = System.Windows.Forms.Cursors.Hand
         Me.Button2.Location = New System.Drawing.Point(232, 30)
         Me.Button2.Name = "Button2"
         Me.Button2.Size = New System.Drawing.Size(51, 31)
@@ -301,16 +304,16 @@ Partial Class Form5
         '
         Me.Label12.AutoSize = True
         Me.Label12.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label12.Location = New System.Drawing.Point(6, 27)
+        Me.Label12.Location = New System.Drawing.Point(15, 35)
         Me.Label12.Name = "Label12"
-        Me.Label12.Size = New System.Drawing.Size(237, 13)
+        Me.Label12.Size = New System.Drawing.Size(240, 13)
         Me.Label12.TabIndex = 14
-        Me.Label12.Text = "verifica los datos del producto a eliminar"
+        Me.Label12.Text = "verifica los datos de la categoria eliminar"
         '
         'Label14
         '
         Me.Label14.AutoSize = True
-        Me.Label14.Location = New System.Drawing.Point(98, 123)
+        Me.Label14.Location = New System.Drawing.Point(104, 133)
         Me.Label14.Name = "Label14"
         Me.Label14.Size = New System.Drawing.Size(44, 13)
         Me.Label14.TabIndex = 15
@@ -319,7 +322,7 @@ Partial Class Form5
         'TextBox10
         '
         Me.TextBox10.Enabled = False
-        Me.TextBox10.Location = New System.Drawing.Point(50, 152)
+        Me.TextBox10.Location = New System.Drawing.Point(50, 163)
         Me.TextBox10.Multiline = True
         Me.TextBox10.Name = "TextBox10"
         Me.TextBox10.Size = New System.Drawing.Size(155, 33)
@@ -328,10 +331,11 @@ Partial Class Form5
         'Button3
         '
         Me.Button3.BackColor = System.Drawing.Color.Red
+        Me.Button3.Cursor = System.Windows.Forms.Cursors.Hand
         Me.Button3.FlatStyle = System.Windows.Forms.FlatStyle.Popup
         Me.Button3.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Button3.ForeColor = System.Drawing.Color.Transparent
-        Me.Button3.Location = New System.Drawing.Point(67, 256)
+        Me.Button3.Location = New System.Drawing.Point(84, 241)
         Me.Button3.Name = "Button3"
         Me.Button3.Size = New System.Drawing.Size(88, 34)
         Me.Button3.TabIndex = 10

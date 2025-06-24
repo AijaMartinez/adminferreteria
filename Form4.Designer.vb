@@ -49,6 +49,7 @@ Partial Class Form4
         Me.Label14 = New System.Windows.Forms.Label()
         Me.TextBox10 = New System.Windows.Forms.TextBox()
         Me.Button3 = New System.Windows.Forms.Button()
+        Me.ComboBox1 = New System.Windows.Forms.ComboBox()
         Me.TabControl1.SuspendLayout()
         Me.TabPage1.SuspendLayout()
         Me.GroupBox1.SuspendLayout()
@@ -63,7 +64,7 @@ Partial Class Form4
         Me.TabControl1.Location = New System.Drawing.Point(5, 4)
         Me.TabControl1.Name = "TabControl1"
         Me.TabControl1.SelectedIndex = 0
-        Me.TabControl1.Size = New System.Drawing.Size(305, 569)
+        Me.TabControl1.Size = New System.Drawing.Size(305, 604)
         Me.TabControl1.TabIndex = 0
         '
         'TabPage1
@@ -76,7 +77,7 @@ Partial Class Form4
         Me.TabPage1.Location = New System.Drawing.Point(4, 22)
         Me.TabPage1.Name = "TabPage1"
         Me.TabPage1.Padding = New System.Windows.Forms.Padding(3)
-        Me.TabPage1.Size = New System.Drawing.Size(297, 543)
+        Me.TabPage1.Size = New System.Drawing.Size(297, 578)
         Me.TabPage1.TabIndex = 0
         Me.TabPage1.Text = "Productos"
         Me.TabPage1.UseVisualStyleBackColor = True
@@ -120,6 +121,7 @@ Partial Class Form4
         '
         'GroupBox1
         '
+        Me.GroupBox1.Controls.Add(Me.ComboBox1)
         Me.GroupBox1.Controls.Add(Me.Label5)
         Me.GroupBox1.Controls.Add(Me.TextBox4)
         Me.GroupBox1.Controls.Add(Me.Label4)
@@ -132,14 +134,14 @@ Partial Class Form4
         Me.GroupBox1.Controls.Add(Me.Button1)
         Me.GroupBox1.Location = New System.Drawing.Point(16, 82)
         Me.GroupBox1.Name = "GroupBox1"
-        Me.GroupBox1.Size = New System.Drawing.Size(258, 443)
+        Me.GroupBox1.Size = New System.Drawing.Size(258, 490)
         Me.GroupBox1.TabIndex = 21
         Me.GroupBox1.TabStop = False
         '
         'Label5
         '
         Me.Label5.AutoSize = True
-        Me.Label5.Location = New System.Drawing.Point(103, 195)
+        Me.Label5.Location = New System.Drawing.Point(103, 168)
         Me.Label5.Name = "Label5"
         Me.Label5.Size = New System.Drawing.Size(49, 13)
         Me.Label5.TabIndex = 19
@@ -147,7 +149,7 @@ Partial Class Form4
         '
         'TextBox4
         '
-        Me.TextBox4.Location = New System.Drawing.Point(50, 211)
+        Me.TextBox4.Location = New System.Drawing.Point(50, 184)
         Me.TextBox4.Multiline = True
         Me.TextBox4.Name = "TextBox4"
         Me.TextBox4.Size = New System.Drawing.Size(155, 33)
@@ -156,7 +158,7 @@ Partial Class Form4
         'Label4
         '
         Me.Label4.AutoSize = True
-        Me.Label4.Location = New System.Drawing.Point(96, 268)
+        Me.Label4.Location = New System.Drawing.Point(91, 296)
         Me.Label4.Name = "Label4"
         Me.Label4.Size = New System.Drawing.Size(63, 13)
         Me.Label4.TabIndex = 17
@@ -166,7 +168,7 @@ Partial Class Form4
         '
         Me.Label1.AutoSize = True
         Me.Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label1.Location = New System.Drawing.Point(42, 28)
+        Me.Label1.Location = New System.Drawing.Point(42, 16)
         Me.Label1.Name = "Label1"
         Me.Label1.Size = New System.Drawing.Size(170, 13)
         Me.Label1.TabIndex = 14
@@ -175,7 +177,7 @@ Partial Class Form4
         'Label3
         '
         Me.Label3.AutoSize = True
-        Me.Label3.Location = New System.Drawing.Point(109, 127)
+        Me.Label3.Location = New System.Drawing.Point(109, 104)
         Me.Label3.Name = "Label3"
         Me.Label3.Size = New System.Drawing.Size(37, 13)
         Me.Label3.TabIndex = 16
@@ -184,7 +186,7 @@ Partial Class Form4
         'Label2
         '
         Me.Label2.AutoSize = True
-        Me.Label2.Location = New System.Drawing.Point(105, 58)
+        Me.Label2.Location = New System.Drawing.Point(105, 46)
         Me.Label2.Name = "Label2"
         Me.Label2.Size = New System.Drawing.Size(44, 13)
         Me.Label2.TabIndex = 15
@@ -192,7 +194,7 @@ Partial Class Form4
         '
         'TextBox3
         '
-        Me.TextBox3.Location = New System.Drawing.Point(50, 284)
+        Me.TextBox3.Location = New System.Drawing.Point(45, 312)
         Me.TextBox3.Multiline = True
         Me.TextBox3.Name = "TextBox3"
         Me.TextBox3.Size = New System.Drawing.Size(155, 86)
@@ -200,7 +202,7 @@ Partial Class Form4
         '
         'TextBox2
         '
-        Me.TextBox2.Location = New System.Drawing.Point(50, 143)
+        Me.TextBox2.Location = New System.Drawing.Point(50, 120)
         Me.TextBox2.Multiline = True
         Me.TextBox2.Name = "TextBox2"
         Me.TextBox2.Size = New System.Drawing.Size(155, 33)
@@ -208,7 +210,7 @@ Partial Class Form4
         '
         'TextBox1
         '
-        Me.TextBox1.Location = New System.Drawing.Point(50, 74)
+        Me.TextBox1.Location = New System.Drawing.Point(50, 62)
         Me.TextBox1.Multiline = True
         Me.TextBox1.Name = "TextBox1"
         Me.TextBox1.Size = New System.Drawing.Size(155, 33)
@@ -216,7 +218,7 @@ Partial Class Form4
         '
         'Button1
         '
-        Me.Button1.Location = New System.Drawing.Point(83, 385)
+        Me.Button1.Location = New System.Drawing.Point(83, 431)
         Me.Button1.Name = "Button1"
         Me.Button1.Size = New System.Drawing.Size(88, 34)
         Me.Button1.TabIndex = 10
@@ -323,11 +325,22 @@ Partial Class Form4
         Me.Button3.Text = "Guardar"
         Me.Button3.UseVisualStyleBackColor = True
         '
+        'ComboBox1
+        '
+        Me.ComboBox1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
+        Me.ComboBox1.FlatStyle = System.Windows.Forms.FlatStyle.Popup
+        Me.ComboBox1.FormattingEnabled = True
+        Me.ComboBox1.ImeMode = System.Windows.Forms.ImeMode.NoControl
+        Me.ComboBox1.Location = New System.Drawing.Point(55, 251)
+        Me.ComboBox1.Name = "ComboBox1"
+        Me.ComboBox1.Size = New System.Drawing.Size(145, 21)
+        Me.ComboBox1.TabIndex = 20
+        '
         'Form4
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(311, 574)
+        Me.ClientSize = New System.Drawing.Size(311, 611)
         Me.Controls.Add(Me.TabControl1)
         Me.Name = "Form4"
         Me.Text = "Form4"
@@ -360,7 +373,6 @@ Partial Class Form4
     Friend WithEvents TextBox3 As TextBox
     Friend WithEvents TextBox2 As TextBox
     Friend WithEvents TextBox1 As TextBox
-    Friend WithEvents Button1 As Button
     Friend WithEvents TabPage2 As TabPage
     Friend WithEvents Label8 As Label
     Friend WithEvents Label9 As Label
@@ -371,4 +383,6 @@ Partial Class Form4
     Friend WithEvents Label14 As Label
     Friend WithEvents TextBox10 As TextBox
     Friend WithEvents Button3 As Button
+    Friend WithEvents Button1 As Button
+    Friend WithEvents ComboBox1 As ComboBox
 End Class

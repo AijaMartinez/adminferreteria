@@ -70,7 +70,7 @@ Public Class Form3
 
         Dim cadena As String = "insert into categories(nombre_categoria) values ('" & nombreCategoria & "')"
 
-        If String.IsNullOrWhiteSpace(TextBox1.Text) Then
+        If String.IsNullOrWhiteSpace(TextBox5.Text) Then
             MessageBox.Show("Por favor ingresa el nombre de la categoria.")
             TextBox5.Focus()
             Exit Sub
@@ -80,7 +80,7 @@ Public Class Form3
         conexion.Close()
 
         CargarCategorias()
-
+        MostrarCategoriasEnDataGridView()
         MessageBox.Show("Los datos se guardaron correctamente")
 
         TextBox5.Text = ""
@@ -114,4 +114,30 @@ Public Class Form3
 
         formularioPadre.DataGridView1.DataSource = tabla
     End Sub
+
+    Private Sub MostrarCategoriasEnDataGridView()
+        Dim conexion As New SqlConnection("Server=LAPTOP-DNV18UKR\SQLEXPRESS;Database=base_ferreteria;Integrated Security=True")
+        Dim consulta As String = "SELECT id, nombre_categoria FROM categories"
+        Dim adaptador As New SqlDataAdapter(consulta, conexion)
+        Dim tabla As New DataTable()
+        adaptador.Fill(tabla)
+
+        formularioPadre.DataGridView2.DataSource = tabla
+    End Sub
+
+
+    Private Sub TextBox4_KeyPress(sender As Object, e As KeyPressEventArgs) Handles TextBox4.KeyPress
+        If Not Char.IsControl(e.KeyChar) And Not Char.IsDigit(e.KeyChar) Then
+            e.Handled = True
+        End If
+    End Sub
+
+
+    Private Sub TextBox2_KeyPress(sender As Object, e As KeyPressEventArgs) Handles TextBox2.KeyPress
+        If Not Char.IsControl(e.KeyChar) And Not Char.IsDigit(e.KeyChar) Then
+            e.Handled = True
+        End If
+    End Sub
+
+
 End Class

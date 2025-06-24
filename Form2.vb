@@ -3,27 +3,24 @@ Imports System.Windows.Forms.VisualStyles.VisualStyleElement
 
 Public Class Form2
     Private Sub Form2_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+
         Try
-            ' Imagen para Button1
-            Dim original1 As Image = Image.FromFile("C:\Users\PC- 8\Downloads\carpinteria.png")
-            Dim nueva1 As New Bitmap(original1, New Size(Button1.Width, Button1.Height))
-            Button1.Image = nueva1
+            Button1.Image = New Bitmap(My.Resources.agregar, New Size(Button1.Width, Button1.Height))
             Button1.ImageAlign = ContentAlignment.MiddleCenter
             Button1.Text = ""
 
-            ' Imagen para Button2
-            Dim original2 As Image = Image.FromFile("C:\Users\PC- 8\Downloads\—Pngtree—carpenter square and pencil vector_12787179.jpg")
-            Dim nueva2 As New Bitmap(original2, New Size(Button2.Width, Button2.Height))
-            Button2.Image = nueva2
+            Button2.Image = New Bitmap(My.Resources.editar, New Size(Button2.Width, Button2.Height))
             Button2.ImageAlign = ContentAlignment.MiddleCenter
             Button2.Text = ""
 
-            ' Imagen para Button3
-            Dim original3 As Image = Image.FromFile("C:\Users\PC- 8\Downloads\delete_3625005.png")
-            Dim nueva3 As New Bitmap(original3, New Size(Button3.Width, Button3.Height))
-            Button3.Image = nueva3
+            Button3.Image = New Bitmap(My.Resources.eliminar, New Size(Button3.Width, Button3.Height))
             Button3.ImageAlign = ContentAlignment.MiddleCenter
             Button3.Text = ""
+
+            Button5.Image = New Bitmap(My.Resources.logout, New Size(Button3.Width, Button3.Height))
+            Button5.ImageAlign = ContentAlignment.MiddleCenter
+            Button5.Text = ""
+
 
 
 
@@ -31,6 +28,7 @@ Public Class Form2
             MessageBox.Show("Error al cargar las imágenes: " & ex.Message)
         End Try
         CargarProductosEnDataGridView()
+        MostrarCategoriasEnDataGridView()
 
     End Sub
 
@@ -41,12 +39,12 @@ Public Class Form2
     End Sub
 
     Private Sub Button2_Click(sender As Object, e As EventArgs) Handles Button2.Click
-        Dim frm4 As New Form4()
+        Dim frm4 As New Form4(Me)
         frm4.Show()
     End Sub
 
     Private Sub Button3_Click(sender As Object, e As EventArgs) Handles Button3.Click
-        Dim frm5 As New Form5()
+        Dim frm5 As New Form5(Me)
         frm5.Show()
     End Sub
 
@@ -91,4 +89,15 @@ Public Class Form2
 
         DataGridView1.DataSource = tabla
     End Sub
+
+    Private Sub MostrarCategoriasEnDataGridView()
+        Dim conexion As New SqlConnection("Server=LAPTOP-DNV18UKR\SQLEXPRESS;Database=base_ferreteria;Integrated Security=True")
+        Dim consulta As String = "SELECT id, nombre_categoria FROM categories"
+        Dim adaptador As New SqlDataAdapter(consulta, conexion)
+        Dim tabla As New DataTable()
+        adaptador.Fill(tabla)
+
+        DataGridView2.DataSource = tabla
+    End Sub
+
 End Class

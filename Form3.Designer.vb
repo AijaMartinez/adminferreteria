@@ -81,7 +81,7 @@ Partial Class Form3
         'Label8
         '
         Me.Label8.AutoSize = True
-        Me.Label8.Location = New System.Drawing.Point(128, 221)
+        Me.Label8.Location = New System.Drawing.Point(136, 223)
         Me.Label8.Name = "Label8"
         Me.Label8.Size = New System.Drawing.Size(52, 13)
         Me.Label8.TabIndex = 21
@@ -92,7 +92,7 @@ Partial Class Form3
         Me.ComboBox1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
         Me.ComboBox1.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.ComboBox1.FormattingEnabled = True
-        Me.ComboBox1.Location = New System.Drawing.Point(92, 246)
+        Me.ComboBox1.Location = New System.Drawing.Point(100, 248)
         Me.ComboBox1.Name = "ComboBox1"
         Me.ComboBox1.Size = New System.Drawing.Size(121, 21)
         Me.ComboBox1.TabIndex = 20
@@ -100,7 +100,7 @@ Partial Class Form3
         'Label5
         '
         Me.Label5.AutoSize = True
-        Me.Label5.Location = New System.Drawing.Point(128, 158)
+        Me.Label5.Location = New System.Drawing.Point(136, 160)
         Me.Label5.Name = "Label5"
         Me.Label5.Size = New System.Drawing.Size(49, 13)
         Me.Label5.TabIndex = 19
@@ -108,7 +108,7 @@ Partial Class Form3
         '
         'TextBox4
         '
-        Me.TextBox4.Location = New System.Drawing.Point(75, 174)
+        Me.TextBox4.Location = New System.Drawing.Point(83, 176)
         Me.TextBox4.Multiline = True
         Me.TextBox4.Name = "TextBox4"
         Me.TextBox4.Size = New System.Drawing.Size(155, 29)
@@ -117,7 +117,7 @@ Partial Class Form3
         'Label4
         '
         Me.Label4.AutoSize = True
-        Me.Label4.Location = New System.Drawing.Point(114, 284)
+        Me.Label4.Location = New System.Drawing.Point(122, 286)
         Me.Label4.Name = "Label4"
         Me.Label4.Size = New System.Drawing.Size(63, 13)
         Me.Label4.TabIndex = 17
@@ -126,17 +126,17 @@ Partial Class Form3
         'Label1
         '
         Me.Label1.AutoSize = True
-        Me.Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label1.Location = New System.Drawing.Point(42, 14)
+        Me.Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label1.Location = New System.Drawing.Point(25, 15)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(243, 13)
+        Me.Label1.Size = New System.Drawing.Size(294, 16)
         Me.Label1.TabIndex = 14
         Me.Label1.Text = "ingrese los datos para un nuevo producto"
         '
         'Label3
         '
         Me.Label3.AutoSize = True
-        Me.Label3.Location = New System.Drawing.Point(130, 101)
+        Me.Label3.Location = New System.Drawing.Point(138, 103)
         Me.Label3.Name = "Label3"
         Me.Label3.Size = New System.Drawing.Size(37, 13)
         Me.Label3.TabIndex = 16
@@ -145,7 +145,7 @@ Partial Class Form3
         'Label2
         '
         Me.Label2.AutoSize = True
-        Me.Label2.Location = New System.Drawing.Point(130, 48)
+        Me.Label2.Location = New System.Drawing.Point(136, 50)
         Me.Label2.Name = "Label2"
         Me.Label2.Size = New System.Drawing.Size(44, 13)
         Me.Label2.TabIndex = 15
@@ -153,7 +153,7 @@ Partial Class Form3
         '
         'TextBox3
         '
-        Me.TextBox3.Location = New System.Drawing.Point(75, 315)
+        Me.TextBox3.Location = New System.Drawing.Point(83, 317)
         Me.TextBox3.Multiline = True
         Me.TextBox3.Name = "TextBox3"
         Me.TextBox3.Size = New System.Drawing.Size(155, 86)
@@ -161,7 +161,7 @@ Partial Class Form3
         '
         'TextBox2
         '
-        Me.TextBox2.Location = New System.Drawing.Point(75, 117)
+        Me.TextBox2.Location = New System.Drawing.Point(83, 119)
         Me.TextBox2.Multiline = True
         Me.TextBox2.Name = "TextBox2"
         Me.TextBox2.Size = New System.Drawing.Size(155, 28)
@@ -169,7 +169,7 @@ Partial Class Form3
         '
         'TextBox1
         '
-        Me.TextBox1.Location = New System.Drawing.Point(75, 64)
+        Me.TextBox1.Location = New System.Drawing.Point(83, 66)
         Me.TextBox1.Multiline = True
         Me.TextBox1.Name = "TextBox1"
         Me.TextBox1.Size = New System.Drawing.Size(155, 27)
@@ -177,7 +177,8 @@ Partial Class Form3
         '
         'Button1
         '
-        Me.Button1.Location = New System.Drawing.Point(108, 423)
+        Me.Button1.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.Button1.Location = New System.Drawing.Point(116, 425)
         Me.Button1.Name = "Button1"
         Me.Button1.Size = New System.Drawing.Size(88, 34)
         Me.Button1.TabIndex = 10
@@ -200,6 +201,7 @@ Partial Class Form3
         '
         'Button2
         '
+        Me.Button2.Cursor = System.Windows.Forms.Cursors.Hand
         Me.Button2.Location = New System.Drawing.Point(101, 279)
         Me.Button2.Name = "Button2"
         Me.Button2.Size = New System.Drawing.Size(118, 38)
@@ -227,11 +229,12 @@ Partial Class Form3
         'Label6
         '
         Me.Label6.AutoSize = True
-        Me.Label6.Location = New System.Drawing.Point(98, 19)
+        Me.Label6.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label6.Location = New System.Drawing.Point(79, 20)
         Me.Label6.Name = "Label6"
-        Me.Label6.Size = New System.Drawing.Size(85, 13)
+        Me.Label6.Size = New System.Drawing.Size(161, 16)
         Me.Label6.TabIndex = 0
-        Me.Label6.Text = "Crear Categorias"
+        Me.Label6.Text = "Crear nueva categoria"
         '
         'Form3
         '
